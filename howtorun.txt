@@ -1,0 +1,19 @@
+# 1. Create project folder
+mkdir RollCall_Game
+cd RollCall_Game
+
+# 2. Install Pygame
+pip install pygame
+
+# 3. Copy all the code above into separate files
+# main.py, game_manager.py, student.py, etc.
+
+# 4. Create assets folder structure
+mkdir -p assets/images/student_sprites
+mkdir -p assets/sounds
+
+# 5. Run the asset generator
+python assets_generator.py
+
+# 6. RUN THE GAME!
+python main.py

@@ -1,0 +1,33 @@
+# Install Python 3.8+ from python.org
+
+# Then install required libraries:
+pip install pygame
+pip install pygame-gui
+```
+
+---
+
+## 📁 PROJECT STRUCTURE
+```
+RollCall_Game/
+│
+├── main.py                 # Main game loop
+├── game_manager.py         # Core game logic
+├── student.py              # Student class
+├── notebook.py             # Notebook system
+├── roll_call.py            # Roll call event
+├── ui.py                   # User interface
+│
+├── assets/
+│   ├── images/
+│   │   ├── hostel_bg.png
+│   │   ├── student_sprites/
+│   │   └── ui/
+│   ├── sounds/
+│   │   ├── bell.wav
+│   │   └── ambient.wav
+│   └── fonts/
+│
+└── data/
+    ├── students.json
+    └── dialogue.json
